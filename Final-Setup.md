@@ -1,4 +1,7 @@
 # Bluefruit Setup
+
+[[https://github.com/neisertb/ECE387Midterm/blob/master/Shield.jpg]]
+
 The Bluefruit uses pins 8,7,and 4 for serial communication, but that setup is already done in the code for you. The only adjustments that need to be made are the modifications to the code. The only real modifications that need to be done are in the loop() function of the Controller example sketch. For this project the only part of the loop() function that is necessary is the part that deals with buttons, and every other part like the color picker and sensors can be removed because they just take up space. A switch statement was then added to find out which button was pressed, and within each case, the variables for the left and right audio were adjusted to fit what the controller wanted to do. The controller, seen below worked the following way. The UP arrow would turn both left and right audio up, and the DOWN button would turn both down. The LEFT arrow would adjust the left audio only, and the RIGHT arrow would adjust the right audio only. If neither ONE nor TWO had been pressed, the LEFT and RIGHT arrows would turn the audio up. The ONE button sets the LEFT and RIGHT buttons to turn the audio up respectively. The TWO button sets the LEFT and RIGHT buttons to turn the audio down respectively. The THREE button sets both left and right audio to 0. the FOUR button sets both left and right audios to the medium volume, which is 64.
 
 [[https://github.com/neisertb/ECE387Midterm/blob/master/controls.png]]
