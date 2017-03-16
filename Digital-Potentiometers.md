@@ -5,7 +5,7 @@ I bought my digital potentiometers from [this](https://www.sparkfun.com/products
 # How do they work?
 
 These chips actually require some knowledge on how they work, so I will go over what to connect each pin to. 
-
+[[https://github.com/neisertb/ECE387Midterm/blob/master/Screen%20Shot%202017-03-16%20at%202.53.03%20PM.png]]
 Pin 1 is the Control Select pin for the chip. This is needed when a master processor is talking to many slaves using the same SPI bus, so when this pin is set to LOW, it reads the input, but when it is set to HIGH, it ignores any input. The input that the CS pin controls for this chip is the SPI input telling what resistance from levels 0-127 it needs to apply to the signal passing through.
 
 Pin 2 is the Clock which is very necessary in SPI communication, because without the proper timing, the chip won't function as it should. There is a dedicated pin on the Arduino for MOSI (Master Out Slave In) SPI, and it is pin 13.
